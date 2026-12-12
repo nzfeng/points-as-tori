@@ -2,7 +2,7 @@
 
 This repo implements _Points as Tori (PAT)_ for estimating signed distance from oriented point clouds. PAT computes signed distance directly from point clouds, and allows fast pointwise evaluation of signed distance at arbitrary spatial resolution --- without requiring discretization, global optimization, or explicit reconstruction.
 
-PAT was introduced in the SIGGRAPH 2026 paper "[Points as Tori: Fast Pointwise Signed Distance for Point Clouds](https://nzfeng.github.io/research/SignedHeatMethod/index.html)" by [Nicole Feng](https://nzfeng.github.io/index.html), [Ioannis Gkioulekas](https://www.cs.cmu.edu/~igkioule/), [Keenan Crane](https://www.cs.cmu.edu/~kmcrane/).
+PAT was introduced in the SIGGRAPH 2026 paper "[Points as Tori: Fast Pointwise Signed Distance for Point Clouds](https://nzfeng.github.io/research/PointsAsTori/index.html)" by [Nicole Feng](https://nzfeng.github.io/index.html), [Ioannis Gkioulekas](https://www.cs.cmu.edu/~igkioule/), [Keenan Crane](https://www.cs.cmu.edu/~kmcrane/).
 
 ![teaser image](media/Teaser.png)
 
