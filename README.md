@@ -12,6 +12,8 @@ Project page with paper, videos, and blog-style explanations: [link](https://nzf
 
 **There's room for contribution**; see "[Areas of improvement](#areas-of-improvement)" and "[Repository TODOs](#repository-todos)". These sections are also good for getting an idea of the limitations of this method. If you have a feature or improvement in mind, or if parts of the repository buggy or poorly explained, leave an issue and/or PR on GitHub.
 
+**Important!**: As described in [this issue](https://github.com/nzfeng/points-as-tori/issues/10), there was a sign error in the original paper and code that prevented saddle points from being fit correctly with tori. I haven't updated the code yet.
+
 ## Usage for signed distance
 
 If building this project from source, it is likely that you may have to first initialize git submodules after cloning the repository, using 
